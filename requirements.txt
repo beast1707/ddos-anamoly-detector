@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+tqdm
+# pydonut may be installed from GitHub; it's optional
